@@ -1,0 +1,49 @@
+{
+  "name": "sprts-salesforce",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Salesforce DX packages for Sports League Management (core + football extension)",
+  "type": "module",
+  "scripts": {
+    "create-scratch-org": "node scripts/create-scratch-org.js",
+    "setup-users": "node scripts/setup-users.js",
+    "seed-data": "node scripts/seed-data.js",
+    "test:unit": "sf force lightning lwc test run",
+    "test:unit:watch": "sf force lightning lwc test run --watch",
+    "test:e2e": "playwright test",
+    "test:e2e:headed": "playwright test --headed",
+    "lint": "eslint **/{aura,lwc}/**",
+    "prettier": "prettier --write \"**/*.{cls,cmp,component,css,html,js,json,md,page,trigger,xml,yaml,yml}\"",
+    "prettier:verify": "prettier --list-different \"**/*.{cls,cmp,component,css,html,js,json,md,page,trigger,xml,yaml,yml}\""
+  },
+  "devDependencies": {
+    "@lwc/eslint-plugin-lwc": "^1.1.2",
+    "@playwright/test": "^1.49.0",
+    "@prettier/plugin-xml": "^2.0.1",
+    "@salesforce/eslint-config-lwc": "^3.2.3",
+    "@salesforce/eslint-plugin-aura": "^2.0.0",
+    "@salesforce/eslint-plugin-lightning": "^1.0.0",
+    "@salesforce/sfdx-lwc-jest": "^1.1.0",
+    "eslint": "^8.11.0",
+    "eslint-plugin-import": "^2.25.4",
+    "eslint-plugin-jest": "^26.1.2",
+    "prettier": "^2.6.0",
+    "prettier-plugin-apex": "^1.10.0"
+  },
+  "engines": {
+    "node": ">=20.9.0"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/andysolomon/sprts-salesforce.git"
+  },
+  "keywords": [
+    "salesforce",
+    "lightning",
+    "lwc",
+    "sports",
+    "management",
+    "league"
+  ]
+}

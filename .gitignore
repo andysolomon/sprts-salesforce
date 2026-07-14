@@ -1,0 +1,17 @@
+node_modules/
+.sf/
+.sfdx/
+.localdevserver/
+.vscode/
+.idea/
+*.log
+.DS_Store
+coverage/
+playwright-report/
+test-results/
+.env
+.env.*
+!.env.example
+*.key
+server.key
+server.crt
